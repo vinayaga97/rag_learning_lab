@@ -36,7 +36,7 @@
   },
   {
     "question": "How does multi-head attention work?",
-    "evidence": "different representation subspaces",
+    "evidence": "different representation",
     "paper": "attention"
   },
   {
@@ -96,7 +96,237 @@
   },
   {
     "question": "What does RAGAS measure about whether retrieved context is relevant?",
-    "evidence": "context relevancy",
+    "evidence": "context relevance",
+    "paper": "ragas"
+  },
+  {
+    "question": "What activation function is used in the feed-forward sub-layers?",
+    "evidence": "ReLU",
+    "paper": "attention"
+  },
+  {
+    "question": "What is applied to the sub-layer output before adding the residual?",
+    "evidence": "layer normalization",
+    "paper": "attention"
+  },
+  {
+    "question": "What scaling factor divides the dot products in attention?",
+    "evidence": "scaled dot-product",
+    "paper": "attention"
+  },
+  {
+    "question": "What encoding is used to handle the vocabulary in English-German?",
+    "evidence": "byte-pair",
+    "paper": "attention"
+  },
+  {
+    "question": "What regularization smooths the target distribution?",
+    "evidence": "label smoothing",
+    "paper": "attention"
+  },
+  {
+    "question": "How many identical layers are stacked in the encoder?",
+    "evidence": "N = 6",
+    "paper": "attention"
+  },
+  {
+    "question": "What positional signal lets the model attend by relative positions?",
+    "evidence": "sinusoid",
+    "paper": "attention"
+  },
+  {
+    "question": "What is the inner-layer dimensionality of the feed-forward network?",
+    "evidence": "2048",
+    "paper": "attention"
+  },
+  {
+    "question": "What search method retrieves documents using inner products?",
+    "evidence": "MIPS",
+    "paper": "rag"
+  },
+  {
+    "question": "What document encoder does the DPR retriever use?",
+    "evidence": "BERT",
+    "paper": "rag"
+  },
+  {
+    "question": "What is the non-parametric memory in RAG?",
+    "evidence": "Wikipedia",
+    "paper": "rag"
+  },
+  {
+    "question": "Which RAG variant uses a different document per token?",
+    "evidence": "RAG-Token",
+    "paper": "rag"
+  },
+  {
+    "question": "What fact verification benchmark does RAG evaluate on?",
+    "evidence": "FEVER",
+    "paper": "rag"
+  },
+  {
+    "question": "How many top documents does RAG retrieve by default?",
+    "evidence": "top-K",
+    "paper": "rag"
+  },
+  {
+    "question": "What approximate index library is used for retrieval?",
+    "evidence": "FAISS",
+    "paper": "rag"
+  },
+  {
+    "question": "Which component is kept fixed during RAG training?",
+    "evidence": "document encoder",
+    "paper": "rag"
+  },
+  {
+    "question": "What seq2seq model serves as the RAG generator?",
+    "evidence": "BART",
+    "paper": "rag"
+  },
+  {
+    "question": "What open-domain QA dataset does RAG report results on?",
+    "evidence": "TriviaQA",
+    "paper": "rag"
+  },
+  {
+    "question": "What does RAG marginalize over to produce the output distribution?",
+    "evidence": "marginalize",
+    "paper": "rag"
+  },
+  {
+    "question": "What generation task tests RAG with answers as questions?",
+    "evidence": "Jeopardy",
+    "paper": "rag"
+  },
+  {
+    "question": "What classic probabilistic structure inspires HNSW's layers?",
+    "evidence": "skip list",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What kind of graph does each layer approximate?",
+    "evidence": "Delaunay",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What search procedure traverses the graph toward the query?",
+    "evidence": "greedy",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What parameter controls the number of established connections?",
+    "evidence": "M",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What parameter controls the size of the dynamic candidate list?",
+    "evidence": "ef",
+    "paper": "hnsw"
+  },
+  {
+    "question": "How is each element's maximum layer chosen?",
+    "evidence": "exponentially decaying",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What earlier algorithm is HNSW an extension of?",
+    "evidence": "NSW",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What is the scaling of HNSW's search complexity?",
+    "evidence": "logarithmic",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What heuristic selects neighbors to keep the graph connected?",
+    "evidence": "heuristic",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What type of graph underlies the navigable small world model?",
+    "evidence": "proximity graph",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What practical metric measures search accuracy?",
+    "evidence": "recall",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What problem does HNSW solve approximately?",
+    "evidence": "nearest neighbor",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What evaluation dataset is introduced for RAGAS?",
+    "evidence": "WikiEval",
+    "paper": "ragas"
+  },
+  {
+    "question": "Is RAGAS evaluation reference-free or reference-based?",
+    "evidence": "reference-free",
+    "paper": "ragas"
+  },
+  {
+    "question": "What metric measures how relevant the generated answer is?",
+    "evidence": "Answer Relevance",
+    "paper": "ragas"
+  },
+  {
+    "question": "What model is prompted to compute the metrics?",
+    "evidence": "gpt-3.5",
+    "paper": "ragas"
+  },
+  {
+    "question": "How does RAGAS estimate answer relevance?",
+    "evidence": "generate",
+    "paper": "ragas"
+  },
+  {
+    "question": "What does faithfulness verify the answer against?",
+    "evidence": "context",
+    "paper": "ragas"
+  },
+  {
+    "question": "What are extracted from the answer to check faithfulness?",
+    "evidence": "statements",
+    "paper": "ragas"
+  },
+  {
+    "question": "What does RAGAS compare its scores against for validation?",
+    "evidence": "human",
+    "paper": "ragas"
+  },
+  {
+    "question": "What is the aim of RAGAS for RAG systems?",
+    "evidence": "evaluation",
+    "paper": "ragas"
+  },
+  {
+    "question": "What kind of pipeline does RAGAS target?",
+    "evidence": "Retrieval Augmented",
+    "paper": "ragas"
+  },
+  {
+    "question": "What does context relevance penalize in retrieved context?",
+    "evidence": "redundant",
+    "paper": "ragas"
+  },
+  {
+    "question": "How many dimensions/metrics does RAGAS propose?",
+    "evidence": "three",
+    "paper": "ragas"
+  },
+  {
+    "question": "What is the name of the algorithm proposed in the HNSW paper?",
+    "evidence": "Hierarchical NSW",
+    "paper": "hnsw"
+  },
+  {
+    "question": "What does the RAGAS acronym stand for?",
+    "evidence": "Generation Assessment",
     "paper": "ragas"
   }
 ]
