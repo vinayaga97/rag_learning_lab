@@ -6,3 +6,6 @@ __pycache__/
 build/
 dist/
 .venv/
+vector_db/
+.DS_Store
+.idea/
